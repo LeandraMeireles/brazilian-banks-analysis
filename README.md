@@ -255,6 +255,16 @@ coletar dados reais, tratá-los com Python, organizá-los em um banco de dados S
 visualizá-los em gráficos. Ainda tenho muito a aprender, e o projeto reflete isso. Ele tem limitações (listadas
 acima) 
 
+## Habilidades adquiridas
+
+- **Coleta de dados públicos:** obtive os relatórios do IF.data (Banco Central) e documentei a fonte, a tentativa via API OData e as limitações.
+- **Qualidade de dados:** verifiquei valores não informados, duplicidades, linhas de totais e consistência contábil.
+- **Python e pandas:** limpei, converti e consolidei os arquivos trimestrais em bases prontas para análise.
+- **Indicadores financeiros:** calculei crescimento, composição do ativo, ROE e ROA simplificados, entendendo que o lucro no IF.data é acumulado por semestre.
+- **Visualização de dados:** criei gráficos comparativos com matplotlib.
+- **SQL e MySQL:** modelei tabelas relacionadas, gerei a carga com Python e escrevi consultas com JOIN, funções de janela (RANK, LAG) e uma view.
+- **Comunicação de resultados:** organizei perguntas, conclusões e limitações, separando o que os dados mostram do que não permitem afirmar.
+
 ---
 
 *Fonte dos dados: Banco Central do Brasil, IF.data.*
